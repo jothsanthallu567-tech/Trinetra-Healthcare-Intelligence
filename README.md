@@ -12,6 +12,12 @@
   <strong>Making Healthcare Access Smarter, More Organized, and Data-Driven.</strong>
 </p>
 
+<p align="center">
+  <a href="https://trinetra-healthcare-intelligence-we.vercel.app/">
+    🌐 <strong>VISIT TRINETRA – LIVE WEBSITE</strong>
+  </a>
+</p>
+
 ---
 
 ## 🏥 About TRINETRA
@@ -64,6 +70,7 @@ The goal is to move beyond simply finding hospitals and toward making healthcare
 ## 🚀 Key Features and Modules
 
 ### 1. Patient Portal
+
 - Patient-oriented healthcare access.
 - Hospital discovery and directory access.
 - Appointment-related services.
@@ -71,12 +78,14 @@ The goal is to move beyond simply finding hospitals and toward making healthcare
 - Dedicated patient interface.
 
 ### 2. Hospital Portal
+
 - Hospital-oriented operational interface.
 - Hospital information and operational updates.
 - Patient-flow and waiting-related information management.
 - Centralized access to hospital management functions.
 
 ### 3. Hospital Crowd Flow Management
+
 One of the central concepts of TRINETRA.
 
 - Monitor available patient-flow information.
@@ -86,6 +95,7 @@ One of the central concepts of TRINETRA.
 - Help hospital administrators understand operational pressure.
 
 ### 4. Healthcare Intelligence and Analytics
+
 TRINETRA focuses on turning hospital operational information into useful insights.
 
 The intended analytical areas include:
@@ -98,18 +108,21 @@ The intended analytical areas include:
 - Insights that can support resource planning and operational decisions.
 
 ### 5. Hospital Directory
+
 - Centralized hospital information.
 - Hospital discovery and directory interface.
 - Location-oriented hospital discovery.
 - Access to available facility information.
 
 ### 6. TRINETRA Administration
+
 - Dedicated administrative interface.
 - Management of relevant platform information.
 - Professional application and approval workflows.
 - Administrative oversight and maintenance controls.
 
 ### 7. Healthcare Services
+
 A centralized service interface covering areas such as:
 
 - Doctor information.
@@ -233,6 +246,14 @@ It is inspired by the design and service structure of government healthcare port
 Hospital information and operational data should be considered subject to verification unless explicitly identified as coming from an authoritative source.
 
 The platform is intended to demonstrate how digital technologies can support healthcare accessibility, hospital operations, and healthcare intelligence.
+
+---
+
+## 🌐 Live Demo
+
+Explore TRINETRA – Healthcare Intelligence:
+
+**Live Website:** https://trinetra-healthcare-intelligence-we.vercel.app/
 
 ---
 
